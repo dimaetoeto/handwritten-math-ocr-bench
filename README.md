@@ -62,7 +62,7 @@ Then run `node bench.mjs --engines tesseract,pix2text`. For a cloud service set 
 
 ## Licence
 
-[MIT](LICENSE). Much of the code was written by AI coding agents (Claude Code and Codex) under my direction.
+[MIT](LICENSE).
 
 ## По-русски
 
