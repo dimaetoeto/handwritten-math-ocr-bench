@@ -1,0 +1,15 @@
+{
+  "name": "handwritten-math-ocr-bench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Compares ways to read handwritten school formulas: a local model, Tesseract and a cloud endpoint",
+  "license": "MIT",
+  "author": "Dmitry Shmyrov",
+  "scripts": {"example": "node make-example.mjs", "bench": "node bench.mjs", "test": "node --test"},
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "sharp": "^0.35.6",
+    "tesseract.js": "^7.0.0"
+  }
+}
