@@ -47,7 +47,7 @@ Put PNG files into `samples/` and describe them in `samples/manifest.json`:
 
 `null` means that there is no formula, and the right answer is silence.
 
-To add the local model, download six files (about 120 MB, MIT licence):
+To add the local model, download six files (about 145 MB, MIT licence):
 
 ```bash
 mkdir -p models/pix2text-mfr-1.5 && cd models/pix2text-mfr-1.5 && for f in config.json tokenizer.json tokenizer_config.json special_tokens_map.json encoder_model.onnx decoder_model.onnx; do curl -fLO "https://huggingface.co/breezedeus/pix2text-mfr-1.5/resolve/main/$f"; done
